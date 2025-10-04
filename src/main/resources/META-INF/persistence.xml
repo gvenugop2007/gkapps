@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+    <persistence-unit name="app-unit">
+        <!--<class>org.gan.gkapps.entities.PaymentSource</class>
+        <class>org.gan.gkapps.entities.Transaction</class>
+        <class>org.gan.gkapps.entities.Category</class>
+        <class>org.gan.gkapps.entities.SubCategory</class>-->
+        <properties>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:sqlite:/Users/I324153/Library/CloudStorage/OneDrive-Personal/Daily_Essentials/appdata.db"/>
+            <property name="jakarta.persistence.jdbc.driver" value="org.sqlite.JDBC"/>
+            <property name="hibernate.dialect" value="org.hibernate.community.dialect.SQLiteDialect"/>
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.show_sql" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>
